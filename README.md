@@ -1,0 +1,2 @@
+# Atlas_radiografias
+NIH Chest X-ray Dataset of 14 Common Thorax Disease Categories: (1, Atelectasis; 2, Cardiomegaly; 3, Effusion; 4, Infiltration; 5, Mass; 6, Nodule; 7, Pneumonia; 8, Pneumothorax; 9, Consolidation; 10, Edema; 11, Emphysema; 12, Fibrosis;)
